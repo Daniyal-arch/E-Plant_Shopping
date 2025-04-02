@@ -151,6 +151,33 @@ If you're sure you want to overwrite remote changes:
 git push -f origin main  # Use with caution!
 ```
 
+### Understanding Git Status Messages
+
+```bash
+# Clean working tree - everything is committed
+On branch main
+nothing to commit, working tree clean
+
+# Changes not staged
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+
+# Untracked files
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+
+# After adding files
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+```
+
+These messages help you understand your repository's current state:
+- "nothing to commit" means all changes are saved
+- "Changes not staged" means files are modified but not added
+- "Untracked files" means new files haven't been added to Git
+- "Changes to be committed" means files are staged and ready to commit
+
 ## Contributing
 
 1. Fork the repository
