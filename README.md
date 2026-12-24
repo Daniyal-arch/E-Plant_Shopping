@@ -4,6 +4,8 @@ A modern e-commerce application for plant shopping with integrated GeoAI capabil
 
 🌐 [Live Repository](https://github.com/Daniyal-arch/E-Plant_Shopping)
 
+Architecture (state, recommendation flow, trade-offs, next steps): [ARCHITECTURE.md](ARCHITECTURE.md)
+
 ## Key Features
 
 - 🌿 Browse and purchase plants
